@@ -240,7 +240,7 @@ const TopUpItem = () => {
       })
       .then(() => {
         alert("Product quantity updated successfully!");
-        navigate("/");
+        navigate("/dashboard");
       })
       .catch((err) => {
         console.error("Error updating product:", err);
